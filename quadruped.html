@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quadruped Robot: CAD to Simulation to Hardware - Mohammed Ashraf</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    .report-container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #1a1a1a;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      line-height: 1.6;
+      color: #fff;
+    }
+    .report-container h1,
+    .report-container h2,
+    .report-container h3 {
+      text-align: left;
+      margin-bottom: 1rem;
+      color: #1db954;
+    }
+    .report-container p,
+    .report-container li,
+    .report-container pre {
+      text-align: justify;
+      margin-bottom: 1rem;
+      color: #fff;
+    }
+    .report-container ul,
+    .report-container ol {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .report-container figure {
+      margin: 1.5rem 0;
+      text-align: center;
+    }
+    .report-container figcaption {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-top: 0.5rem;
+    }
+    .highlight {
+      background: #222;
+      border-left: 4px solid #1db954;
+      padding: 0.5rem 1rem;
+      margin: 1rem 0;
+      font-family: monospace;
+      color: #1db954;
+      font-size: 1rem;
+      overflow-x: auto;
+    }
+      .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.75rem; margin:1.5rem 0; }
+    .stat { background:#222; border-radius:8px; padding:.8rem 1rem; }
+    .stat b { display:block; color:#1db954; font-size:1.35rem; }
+    .stat span { color:#bbb; font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <a href="index.html" class="logo">Mohammed Ashraf</a>
+      <ul class="nav-links">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="report-container">
+    <h1>12-DOF Quadruped Robot</h1>
+    <p><em>From SolidWorks CAD to a validated MuJoCo model and a trotting gait, ahead of hardware bring-up on a Jetson Orin Nano</em></p>
+    <p><strong>Status:</strong> in progress. Simulation and model validation are done, and hardware bring-up is next.</p>
+
+    <figure>
+      <img src="assets/images/projects/quadruped/walk.gif" alt="Quadruped trotting in MuJoCo" style="max-width:700px; width:100%;">
+      <figcaption>Open-loop trot in MuJoCo at a 0.15 m/s command, with servo torque and speed limits modelled.</figcaption>
+    </figure>
+
+    <div class="stats">
+      <div class="stat"><b>0.15 mm</b><span>median sim-mesh to CAD error</span></div>
+      <div class="stat"><b>95%</b><span>of commanded speed reached</span></div>
+      <div class="stat"><b>&lt; 2.4&deg;</b><span>max body roll / pitch while walking</span></div>
+      <div class="stat"><b>2.0&deg;</b><span>joint tracking RMS</span></div>
+      <div class="stat"><b>&le; 40%</b><span>of servo torque limit used</span></div>
+      <div class="stat"><b>108</b><span>gaits swept, 38 feasible</span></div>
+    </div>
+
+    <h2>Goal</h2>
+    <p>Design and build a small (about 1 kg) 12-DOF quadruped and take it from CAD to walking hardware. Every step is checked in simulation first, so nothing reaches the servos untested.</p>
+
+    <h2>Approach</h2>
+    <ul>
+      <li><strong>CAD to model:</strong> the SolidWorks assembly is exported to URDF and MJCF. Masses and inertias come from the parts, and the model is checked automatically against the CAD (median mesh error 0.15 mm, identical URDF and MJCF kinematics over 500 random poses).</li>
+      <li><strong>Servo model:</strong> the joints use the real servo limits (2.94 N&middot;m stall at 12 V, derated to the 11.1 V battery), so the simulation can't ask for torque or speed the hardware doesn't have.</li>
+      <li><strong>Joint limits:</strong> a self-collision sweep maps the safe range of every joint.</li>
+      <li><strong>Gait:</strong> leg IK and an open-loop trot. A sweep over 108 combinations of period, swing height, body height and foot offset picks gaits that stay under 5&deg; of tilt and within servo speed limits.</li>
+      <li><strong>Test discipline:</strong> every run saves a recording, an overlay video and <code>metrics.json</code>, and the leg IK and servo model have unit tests.</li>
+    </ul>
+
+    <h2>Results so far</h2>
+    <ul>
+      <li>Stands on four feet with 0.3&deg; of tilt, using only 6% of stall torque, and settles cleanly after a 5 cm drop.</li>
+      <li>Trots at 0.142 m/s for a 0.15 m/s command, with 1 mm of lateral drift and at most 40% of the torque limit.</li>
+    </ul>
+
+    <h2>Next</h2>
+    <ul>
+      <li>Measure the real part masses, then bring up the servos one leg at a time on the Jetson Orin Nano.</li>
+      <li>Close the loop with the IMU, then add perception (stereo camera, RPLidar C1) over ROS 2 Jazzy.</li>
+    </ul>
+
+    <p><strong>Stack:</strong> SolidWorks, MuJoCo, Python, ROS 2 Jazzy, Jetson Orin Nano</p>
+  </div>
+  <footer style="text-align: center; padding: 1rem 0; background-color: #000; color: #1db954;">
+    <p>&copy; 2026 Mohammed Ashraf. All rights reserved.</p>
+  </footer>
+</body>
+</html>

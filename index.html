@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Mohammed Ashraf - Robotics & Computer Vision Engineer</title>
+  <meta property="og:image" content="assets/images/preview/image.jpeg">
+  <meta name="description"
+    content="Mohammed Ashraf - Computer Vision Engineer specializing in Robotics, Control, and ROS Development">
+  <meta name="keywords"
+    content="Mohammed Ashraf, Robotics Engineer, ROS Developer, Control Systems, Navigation, Robotics Portfolio, Robotics Projects">
+  <meta name="author" content="Mohammed Ashraf">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Mohammed Ashraf - Robotics Portfolio">
+  <meta property="og:description"
+    content="Explore the portfolio of Mohammed Ashraf, a Robotics Engineer with expertise in Control, Navigation, and ROS Development.">
+  <meta property="og:image" content="assets/images/preview/image.jpeg">
+  <meta property="og:url" content="https://mohammedabdelrehim.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohammed Ashraf - Robotics Portfolio">
+  <meta name="twitter:description"
+    content="Explore the portfolio of Mohammed Ashraf, a Robotics Engineer with expertise in Control, Navigation, and ROS Development.">
+  <meta name="twitter:image" content="assets/images/preview/image.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    .featured-list { display:flex; flex-direction:column; gap:2rem; margin-bottom:3.5rem; }
+    .featured-card { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:1.75rem; align-items:center;
+      background:#121212; border:1px solid #232323; border-radius:12px; padding:1.5rem; color:inherit; text-decoration:none;
+      transition:border-color .2s, transform .2s; }
+    .featured-card:hover { border-color:#1db954; transform:translateY(-4px); }
+    .featured-card:nth-child(even) .featured-media { order:2; }
+    .featured-media img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:8px; display:block; }
+    .featured-body h3 { color:#1db954; margin:0 0 .35rem; font-size:1.35rem; }
+    .featured-status { display:inline-block; font-size:.75rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
+      color:#1db954; border:1px solid #1db954; border-radius:999px; padding:.1rem .6rem; margin-bottom:.75rem; }
+    .featured-body p { color:#ccc; margin:0 0 .9rem; text-align:left; }
+    .featured-points { list-style:none; padding:0; margin:0 0 1rem; }
+    .featured-points li { color:#e6e6e6; padding-left:1.1rem; position:relative; margin-bottom:.4rem; text-align:left; }
+    .featured-points li::before { content:""; position:absolute; left:0; top:.6em; width:.45rem; height:.45rem; border-radius:50%; background:#1db954; }
+    .featured-points b { color:#fff; }
+    .featured-stack { display:flex; flex-wrap:wrap; gap:.4rem; }
+    .featured-stack span { font-size:.8rem; color:#bbb; background:#1e1e1e; border-radius:6px; padding:.2rem .55rem; }
+    .featured-more { color:#1db954; font-weight:600; font-size:.9rem; margin-top:1rem; display:inline-block; }
+    .projects-subhead { text-align:center; color:#fff; margin:0 0 1.5rem; font-size:1.3rem; }
+    @media (max-width: 800px) {
+      .featured-card { grid-template-columns:1fr; }
+      .featured-card:nth-child(even) .featured-media { order:0; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="container">
+      <a href="#home" class="logo" style="font-size: 2em; text-decoration: none;">Mohammed Ashraf</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home-section">
+    <div class="background-slideshow"></div>
+    <div class="container">
+      <h1 class="animated-text">Hi, I'm Mohammed Ashraf</h1>
+      <p class="animated-text">PhD Student in Mechatronics @ GUC | Robotics & Computer Vision Engineer</p>
+      <div class="social-links animated-text">
+        <a href="https://github.com/mohammedabdelrehim" target="_blank"><i class="fab fa-github"
+            style="font-size: 1.5em;"></i></a>
+        <!-- <a href="https://jerinpeter14.medium.com/" target="_blank"><i class="fab fa-medium-m"
+            style="font-size: 1.5em;"></i></a> -->
+        <a href="mailto:mohamadd.abdelrahim@gmail.com"><i class="fas fa-envelope" style="font-size: 1.5em;"></i></a>
+        <a href="https://www.linkedin.com/in/mohammedashraf95" target="_blank"><i class="fab fa-linkedin"
+            style="font-size: 1.5em;"></i></a>
+        <a href="https://www.youtube.com/@mohammedashraf5421" target="_blank"><i class="fab fa-youtube"
+            style="font-size: 1.5em;"></i></a>
+      </div>
+      <div class="resume-container animated-text">
+        <a href="https://drive.google.com/file/d/1ot7YXWU0gK1e3mnhpT4NmqNxHph2G5d3/view?usp=sharing" target="_blank"
+          class="resume-button">
+          <i class="fas fa-download"></i> Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Button -->
+
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container black-box">
+      <h2>About Me</h2>
+      <p>
+        I am a PhD student in Mechatronics Engineering and an Assistant Lecturer at the German University in Cairo, Egypt.
+        I hold an MSc in Mechatronics Engineering with a focus on computer vision. I have a strong background in simulation & control, edge deployment, and autonomous systems, with hands-on
+        experience in ROS, Python, C++, and embedded systems.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="education-section">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="education-list">
+        <div class="education-item">
+          <div class="education-header">
+            <h3>German University in Cairo, Egypt</h3>
+            <img src="assets/images/education/guc.png" alt="German University in Cairo Logo">
+          </div>
+          <p>PhD in Mechatronics Engineering</p>
+          <p>Oct 2026 &ndash; Present (expected 2030)</p>
+        </div>
+
+        <div class="education-item">
+          <div class="education-header">
+            <h3>German University in Cairo, Egypt</h3>
+            <img src="assets/images/education/guc.png" alt="German University in Cairo Logo">
+          </div>
+          <p>MSc in Mechatronics Engineering</p>
+          <p>Courses: Artificial Intelligence, Computer Vision, Natural Language Processing, Image Processing, Reinforcement Learning & Optimal Control,
+            Optimization Techniques  for multi-cooperative systems, Sensors Technology, Robotics, Advanced Mechatronics Engineering, Optimization of Mechanical
+            Systems</p>
+        </div>
+
+        <div class="education-item">
+          <div class="education-header">
+            <h3>German University in Cairo, Egypt</h3>
+            <img src="assets/images/education/guc.png" alt="German University in Cairo Logo">
+          </div>
+          <p>BSc in Mechatronics Engineering</p>
+          <p>2018 &ndash; 2023</p>
+          <p>Courses: Robotics and Industrial Automation, Machine Learning, Real Time Operating Systems, Control
+            Systems, Digital Signal Processing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fas fa-code"></i>
+          <h3>Programming</h3>
+          <p>C/C++, Python, Embedded C, MATLAB</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-brain"></i>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Deep Learning, Reinforcement Learning, Computer Vision, TensorFlow, PyTorch, OpenAI Gym</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-robot"></i>
+          <h3>Robotics &amp; Perception</h3>
+          <p>ROS2, IsaacSim, MoveIt, SLAM (RTAB-Map, GMapping), OpenCV, PCL</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-compass"></i>
+          <h3>Control &amp; Navigation</h3>
+          <p>Path Planning, Kalman Filters, PID, MPC Control</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-microchip"></i>
+          <h3>Embedded &amp; Systems</h3>
+          <p>RTOS, PlatformIO, STM32, ESP32, Raspberry Pi, Jetson Nano</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      <div class="featured-list">
+        <a class="featured-card" href="so101-vision-teleop/">
+          <div class="featured-media"><img src="assets/images/projects/so101/sim_sort.png" alt="Two SO-101 arms in MuJoCo with a colour-sorting task"></div>
+          <div class="featured-body">
+            <span class="featured-status">In progress</span>
+            <h3>SO-101 Vision Teleop: Two Hands, Two Arms</h3>
+            <p>Bimanual teleoperation from bare-hand tracking. Each tracked hand drives one SO-101 arm through IK, over ROS 2, into a MuJoCo twin and then the real arm on a Jetson Orin Nano.</p>
+            <ul class="featured-points">
+              <li>Stereo hand tracking (laptop + phone), calibrated to <b>~1% depth error at 50 cm</b></li>
+              <li>Two-arm command schema with joint limits and hold / neutral safety modes; <b>25/25</b> offline checks pass</li>
+              <li>Scripted &ldquo;virtual hand&rdquo; sorts <b>4/4 cubes</b> through the same 6 hand controls</li>
+            </ul>
+            <div class="featured-stack"><span>ROS 2</span><span>MuJoCo</span><span>MediaPipe</span><span>Stereo Vision</span><span>IK</span><span>LeRobot</span></div>
+            <span class="featured-more">Project page &rarr;</span>
+          </div>
+        </a>
+
+        <a class="featured-card" href="quadruped.html">
+          <div class="featured-media"><img src="assets/images/projects/quadruped/walk.gif" alt="12-DOF quadruped trotting in MuJoCo"></div>
+          <div class="featured-body">
+            <span class="featured-status">In progress</span>
+            <h3>12-DOF Quadruped Robot</h3>
+            <p>A 1 kg quadruped designed in SolidWorks and taken through a validated simulation model to a trotting gait, ahead of hardware bring-up on a Jetson Orin Nano.</p>
+            <ul class="featured-points">
+              <li>CAD &rarr; MuJoCo model matched to <b>0.15 mm</b> median mesh error, with real servo torque and speed limits</li>
+              <li>Open-loop trot reaches <b>95%</b> of commanded speed with <b>&lt; 2.4&deg;</b> body tilt and <b>&le; 40%</b> torque</li>
+              <li>Swept <b>108</b> gait configurations automatically; every run logs video and metrics</li>
+            </ul>
+            <div class="featured-stack"><span>SolidWorks</span><span>MuJoCo</span><span>Legged Locomotion</span><span>Python</span><span>ROS 2</span></div>
+            <span class="featured-more">Project page &rarr;</span>
+          </div>
+        </a>
+
+        <a class="featured-card" href="auto_quad.html">
+          <div class="featured-media"><img src="assets/images/projects/auto_quad/quad.jpg" alt="Autonomous quadcopter platform"></div>
+          <div class="featured-body">
+            <span class="featured-status">In progress</span>
+            <h3>Autonomous Quadcopter for GPS-Denied Indoor Navigation</h3>
+            <p>An indoor quadcopter that maps with LiDAR, perceives depth with a stereo camera, with a custom STM32 flight controller in development.</p>
+            <ul class="featured-points">
+              <li>Bare-metal <b>STM32F401</b> firmware (no HAL) with an MPU6050 IMU streamed over USB to a live 3D attitude viewer</li>
+              <li>Real-time <b>Cartographer SLAM</b> from LiDAR and calibrated stereo disparity for depth</li>
+              <li>ROS 2 + Gazebo + ArduPilot simulation with EKF state estimation; autonomous navigation in progress</li>
+            </ul>
+            <div class="featured-stack"><span>Embedded C</span><span>STM32</span><span>ROS 2</span><span>SLAM</span><span>Stereo Vision</span><span>Gazebo</span></div>
+            <span class="featured-more">Project page &rarr;</span>
+          </div>
+        </a>
+      </div>
+
+      <h3 class="projects-subhead">More Projects</h3>
+      <div class="project-grid">
+        <!-- Project 1 -->
+
+        <a href="autonomous_indoor_delivery_robot.html" style="text-decoration: none; color: inherit;">
+          <div class="project-card">
+            <img src="assets/images/projects/nova.jpg" alt="Autonomous Indoor Delivery Robot">
+            <h3>Autonomous Indoor Delivery Robot</h3>
+            <p>Developed an autonomous indoor delivery robot using ROS for precise path planning. Integrated sensor
+              fusion (Lidar, Wheel odom, IMU) with EKF for high accuracy localization. Designed a PyQT-based GUI for
+              easy user interaction and voice control.</p>
+            <ul class="project-skills">
+              <li>ROS</li>
+              <li>Path Planning</li>
+              <li>Sensor Fusion</li>
+              <li>Extended Kalman Filter</li>
+              <li>PyQT GUI</li>
+              <li>Voice Control</li>
+              <li>Solid Works</li>
+            </ul>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a href="parallel_robot.html" style="text-decoration: none; color: inherit;">
+          <div class="project-card">
+            <img src="assets/images/projects/parallel_robot.gif" alt="Robot Manipulator for Drug Delivery">
+            <h3>Robot Manipulator for Drug Delivery</h3>
+            <p>Developed a parallel robotic system using inverse kinematics and CTC control for spiral motions. 
+              It features efficient trajectory planning and enhanced reliability through helical trajectory generation 
+              and robust task space design.</p>
+            <ul class="project-skills">
+              <li>Robotics</li>
+              <li>Matlab/Simulink</li>
+              <li>Kinematics/Dynamics</li>
+              <li>Trajectory Planning</li>
+              <li>PID/CTC Control</li>
+              <li>Automation</li>
+            </ul>
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="assets/images/projects/multimodal.png" alt="Multimodal Calibration Dataset">
+          <h3>Multimodal Calibration Dataset</h3>
+          <p>A versatile multimodal calibration platform that uses robotic arms and a high-precision MoCap system to
+            collect diverse extrinsic data between cameras and LiDAR sensors across both static and dynamic
+            configurations.</p>
+          <ul class="project-skills">
+            <li>ROS</li>
+            <li>Camera-LiDAR Calibration</li>
+            <li>Manipulation</li>
+            <li>MoCap</li>
+            <li>Extrinsic Calibration</li>
+            <li>Data Collection</li>
+          </ul>
+        </div>
+        <!-- Project 4 -->
+        <a href="digital_twin_manipulator.html" style="text-decoration: none; color: inherit;">
+          <div class="project-card">
+            <img src="assets/images/projects/4wd.jpg" alt="Digital Twin Vision Robots">
+            <h3>Digital Twin Vision Robot Manipulator</h3>
+            <p>Developed a digital twin and vision model for a robotic manipulator to bridge between simulation and real hardware.</p>
+
+            <ul class="project-skills">
+              <li>Computer Vision</li>
+              <li>Large Language Models</li>
+              <li>Robotics</li>
+              <li>Digital Twin</li>
+              <li>Sim2Real</li>
+            </ul>
+          </div>
+        </a>
+
+        <!-- Project 5 -->
+        <a href="dqn.html" style="text-decoration: none; color: inherit;">
+          <div class="project-card">
+            <img src="assets/images/projects/rl.png" alt="Autonomous Navigation of a Mecanum Robot Using DQN in ROS 2">
+            <h3>Autonomous Navigation of a Mecanum Robot Using DQN in ROS 2</h3>
+            <p>This project implements DQN in ROS2 for autonomous navigation of a mecanum-wheeled robot. The robot
+              learns
+              to reach its target while avoiding obstacles in a simulated environment.</p>
+            <ul class="project-skills">
+              <li>ROS2</li>
+              <li>Deep Reinforcement Learning</li>
+              <li>Mecanum Kinematics</li>
+              <li>Autonomous Navigation</li>
+              <li>PyTorch</li>
+              <li>Simulation</li>
+            </ul>
+          </div>
+        </a>
+
+      </div>
+      <!-- <button class="more-button" id="toggleProjects">More Projects</button> -->
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section">
+    <div class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item left">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="assets/images/education/guc.png" alt="German University in Cairo">
+                <h3>German University in Cairo</h3>
+                <p>Assistant Lecturer</p>
+                <p>Sep 2025 - Present</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Teaching Control Theory, Robotics, Autonomous Systems, and AI for undergraduate and graduate students.</li>
+                  <li>Assisting in research for the perception stack and optimization on robotics</li>
+                  <li>Mentoring students and projects developed throughout the semesters</li>
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">AI</span>
+                  <span class="keyword-tag">Computer Vision</span>
+                  <span class="keyword-tag">Robotics</span>
+                  <span class="keyword-tag">Autonomous Systems</span>
+                  <span class="keyword-tag">Control Theory</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="assets/images/companies/beyond.png" alt="BeyondApps Group">
+                <h3>BeyondApps Group</h3>
+                <p>Computer Vision Intern</p>
+                <p>Oct 2025 - Dec 2025</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Developed an end-to-end pipeline to generate fully customizable banners with self-evaluation for advertisements based on the business desires</li>
+                  <li>Improved the pipeline and cut the generation time by 30%</li>
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">Generative AI</span>
+                  <span class="keyword-tag">Computer Vision</span>
+                  <span class="keyword-tag">Python</span>
+                  <span class="keyword-tag">Pipeline Optimization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="assets/images/companies/nti.png" alt="National Telecommunication Institute">
+                <h3>NTI</h3>
+                <p>Computer Vision Intern</p>
+                <p>Jun 2025 - Oct 2025</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Designed and implemented a real-time YOLOv8 object detection model and deployed it on Jetson
+                    Orin Nano
+                  </li>
+                  <li>Improved the model inference speed by 30% while maintaining decent accuracy</li>
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">Object Detection</span>
+                  <span class="keyword-tag">Edge Deployment</span>
+                  <span class="keyword-tag">Model Optimization</span>
+                  <span class="keyword-tag">Quantization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <h3>Military</h3>
+                <p>Military Service</p>
+                <p>Oct. 2023 - Jan 2025</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Served in the military for over a year.</li>
+                  <li>Built teamwork and discipline</li>
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">Teamwork</span>
+                  <span class="keyword-tag">Communication</span>
+                  <span class="keyword-tag">Critical Thinking</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item left">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="assets/images/education/guc.png" alt="German University in Cairo">
+                <h3>German University in Cairo</h3>
+                <p>Control Engineer Research Intern</p>
+                <p>Apr 2022 - Aug 2022</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Developed, with the assistance of the German Aerospace Center (DLR), an efficient and smart solar energy solution for home</li>
+                  <li>Implemented and optimized the low-level algorithm and the circuit for the system. Cut down the average household electrical costs during
+                      the summer by 15%
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">Control</span>
+                  <span class="keyword-tag">Optimization</span>
+                  <span class="keyword-tag">Renewable Energy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- <div class="timeline-item right">
+          <div class="timeline-content flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <img src="assets/images/companies/aug.png" alt="Augsense Labs">
+                <h3>Augsense Labs</h3>
+                <p>Software Intern - ROS Developer</p>
+                <p>Feb 2020 - Sept 2020</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Responsibilities</h3>
+                <ul class="experience-details">
+                  <li>Built a 4-wheel drive outdoor robot equipped with 3D cameras for visual SLAM.</li>
+                  <li>Implemented real-time appearance-based mapping for GPS-denied navigation.</li>
+                  <li>Optimized visual odometry algorithms for varied lighting conditions.</li>
+                </ul>
+                <div class="job-keywords">
+                  <span class="keyword-tag">Visual SLAM</span>
+                  <span class="keyword-tag">Outdoor Nav</span>
+                  <span class="keyword-tag">Computer Vision</span>
+                  <span class="keyword-tag">ROS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Publications Section -->
+  <section id="publications" class="publications-section">
+    <div class="container">
+      <h2>Publications</h2>
+      <div class="publications-grid">
+
+        <div class="publication-card">
+          <div class="publication-info">
+            <h3>Computed torque control of a prismatic-input delta parallel robot</h3>
+            <p class="publication-authors">A. Fathy, M. Ashraf, Ayman A. ElBadawy</p>
+            <p>
+              IEEE Novel Intelligent And Leading Emerging Sciences Conference (NILES), Cairo, Egypt, 2022 - IEEE
+              Xplore
+            </p>
+            <a href="https://ieeexplore.ieee.org/document/9942389" target="_blank" class="publication-link">
+              View Paper
+            </a>
+          </div>
+        </div>
+
+        <!-- Publication 1 -->
+        <!-- <div class="publication-card">
+          <div class="publication-info">
+            <h3>Computed torque control of a prismatic-input delta parallel robot</h3>
+            <p class="publication-authors">A. Fathy, M. Ashraf, Ayman A. ElBadawy</p>
+            <p>
+              2022 IEEE Novel Intelligent And Leading Emerging Sciences Conference (NILES), Cairo, Egypt, 2022 - IEEE
+              Xplore
+            </p>
+            <a href="https://ieeexplore.ieee.org/document/9942389" target="_blank" class="publication-link">
+              View Paper
+            </a> -->
+        
+            <!-- Embedded YouTube Video -->
+            <!-- <div class="publication-video">
+              <iframe width="100%" height="200" src="https://www.youtube.com/embed/sJpIB1qDBU4"
+                title="Development of a Low-Cost Multipurpose Autonomous Navigation Robot" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Workshops & Mentorships Slideshow Section -->
+  <!-- <section id="workshops" class="workshops-section">
+    <div class="container">
+      <h2>Workshops & Mentorships</h2>
+      <div class="slider">
+        <div class="slide active">
+          <img src="assets/images/teaching/3.jpg" alt="Robotics Automation Workshop" style="width: 100; height: auto;">
+          <p>ROS Workshop</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/4.jpg" alt="AI &amp; ML Mentorship Program"
+            style="width: 100%; height: auto;">
+          <p>ROS Workshop</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/5.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>RSET | Introduction to Embedded Systems</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/6.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>MITS | Implementation of Autonomous Navigation using ROS</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/7.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>CRS | Programming Robots using Arduino</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/8.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p> RSET | Tekshetra | Techfest | Intro to ROS</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/9.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p> IIT Ropar | Paper Presentaion | AIR 2024 </p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/10.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>Providence College | Building ROS based hardware projects</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/11.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>CUSAT | Introduction to Mobile Robotics </p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/12.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>MITS | Faculty Development Program | Introduction to ROS</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/13.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>MITS | Faculty Development Program | Introduction to ROS</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/14.jpeg" alt="Advanced ROS Workshop" style="width: 70%; height: auto;">
+          <p>RSET | ROS Based Modelling</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/15.jpeg" alt="Advanced ROS Workshop" style="width: 70%; height: auto;">
+          <p>MITS | Unlocking ROS2 </p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/16.jpeg" alt="Advanced ROS Workshop" style="width: 70%; height: auto;">
+          <p>MACE | Introduction to Mobile Robotics</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/17.jpeg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>FISAT | Building hardware robots </p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/18.jpeg" alt="Advanced ROS Workshop" style="width: 70%; height: auto;">
+          <p>IEEE SCT SB | Building Line Follower Robots</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/1.jpg" alt="Advanced ROS Workshop" style="width: 100%; height: auto;">
+          <p>UCR | BCOE Robotics Summer Camp</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/teaching/19.jpeg" alt="Advanced ROS Workshop" style="width: 70%; height: auto;">
+          <p>SCT College | IEEE</p>
+        </div> -->
+  
+        <!-- Add more slides as needed -->
+        <!-- <div class="prev">&#10094;</div>
+        <div class="next">&#10095;</div>
+        
+        <div class="dots-container">
+          <span class="dot" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+          <span class="dot" onclick="currentSlide(3)"></span>
+          <span class="dot" onclick="currentSlide(4)"></span>
+          <span class="dot" onclick="currentSlide(5)"></span>
+          <span class="dot" onclick="currentSlide(6)"></span>
+          <span class="dot" onclick="currentSlide(7)"></span>
+          <span class="dot" onclick="currentSlide(8)"></span>
+          <span class="dot" onclick="currentSlide(9)"></span>
+          <span class="dot" onclick="currentSlide(10)"></span>
+          <span class="dot" onclick="currentSlide(11)"></span>
+          <span class="dot" onclick="currentSlide(12)"></span>
+          <span class="dot" onclick="currentSlide(13)"></span>
+          <span class="dot" onclick="currentSlide(14)"></span>
+          <span class="dot" onclick="currentSlide(15)"></span>
+          <span class="dot" onclick="currentSlide(16)"></span>
+          <span class="dot" onclick="currentSlide(17)"></span>
+          <span class="dot" onclick="currentSlide(18)"></span>
+          <span class="dot" onclick="currentSlide(19)"></span>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="achievements-section">
+    <div class="container">
+      <h2>Achievements</h2>
+      <div class="slider achievements-slider">
+        <div class="slide active">
+          <img src="assets/images/achievements/1.jpeg" alt="Achievement 1" style="width: 980%; height: auto;">
+          <p>Robotics Challenge - ASME GUC</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/2.jpeg" alt="Achievement 2" style="width: 130%; height: auto;">
+          <p>Niles 2022 | IEEE Conference | 3rd Best Paper Award</p>
+        </div>
+        <!-- <div class="slide">
+          <img src="assets/images/achievements/3.jpg" alt="Achievement 3" style="width: 130%; height: auto;">
+          <p>Artpark Robotics Challenge - Finalist | IISC Banglore</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/4.jpg" alt="Achievement 4" style="width: 130%; height: auto;">
+          <p>Nasa Space Apps Hackathon | 1st Prize</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/5.jpg" alt="Achievement 5" style="width: 70%; height: auto;">
+          <p>IEEE IAS CMD Student Robotics Demonstration Contest | 1st Prize</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/6.jpeg" alt="Achievement 6" style="width: 70%; height: auto;">
+          <p>Best Paper Award</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/7.jpeg" alt="Achievement 7" style="width: 70%; height: auto;">
+          <p>Ottonomo | 1st Prize</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/8.jpg" alt="Achievement 7" style="width: 70%; height: auto;">
+          <p>Best Paper Award | AIC 2022</p>
+        </div>
+        <div class="slide">
+          <img src="assets/images/achievements/9.png" alt="Achievement 7" style="width: 70%; height: auto;">
+          <p>IEEE International Competition | 1st Prize - Asia Pacific</p>
+        </div> -->
+        
+        <div class="prev">&#10094;</div>
+        <div class="next">&#10095;</div>
+        <div class="dots-container">
+          <span class="dot" onclick="currentAchievementSlide(1)"></span>
+          <span class="dot" onclick="currentAchievementSlide(2)"></span>
+          <!-- <span class="dot" onclick="currentAchievementSlide(3)"></span>
+          <span class="dot" onclick="currentAchievementSlide(4)"></span>
+          <span class="dot" onclick="currentAchievementSlide(5)"></span>
+          <span class="dot" onclick="currentAchievementSlide(6)"></span>
+          <span class="dot" onclick="currentAchievementSlide(7)"></span>
+          <span class="dot" onclick="currentAchievementSlide(8)"></span>
+          <span class="dot" onclick="currentAchievementSlide(9)"></span> -->
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p style="text-align: center;">Feel free to reach out for collaborations or opportunities!</p>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:mohamadd.abdelrahim@gmail.com">mohamadd.abdelrahim@gmail.com</a></p>
+        <!-- Social media icons -->
+        <div class="social-links animated-text">
+          <a href="https://www.linkedin.com/in/mohammedashraf95" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/mohammedabdelrehim" target="_blank"><i class="fab fa-github"></i></a>
+          <!-- <a href="https://jerinpeter14.medium.com/" target="_blank"><i class="fab fa-medium-m"></i></a> -->
+          <a href="mailto:mohamadd.abdelrahim@gmail.com"><i class="fas fa-envelope"></i></a>
+          <!-- <a href="https://www.instagram.com/jerin_peter/" target="_blank"><i class="fab fa-instagram"></i></a> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mohammed Ashraf. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
